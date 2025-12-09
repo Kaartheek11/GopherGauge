@@ -1,4 +1,4 @@
-# dbtester
+# Gophergauge
 
 [![Build Status](https://img.shields.io/travis/etcd-io/dbtester.svg?style=flat-square)](https://travis-ci.com/etcd-io/dbtester) [![Godoc](http://img.shields.io/badge/go-documentation-blue.svg?style=flat-square)](https://godoc.org/github.com/etcd-io/dbtester)
 
@@ -9,7 +9,7 @@ It includes github.com/golang/freetype, which is based in part on the work of th
 <br><br><hr>
 ##### Performance Analysis
 
-- Latest test results can be found at https://github.com/etcd-io/dbtester/tree/master/test-results
+- Latest test results can be found at https://github.com/Kaartheek11/GopherGauge/tree/main/test-results
 - Exploring Performance of etcd, Zookeeper and Consul Consistent Key-value Datastores (February 17, 2017)
   - https://coreos.com/blog/performance-of-etcd.html
 
@@ -17,22 +17,21 @@ It includes github.com/golang/freetype, which is based in part on the work of th
 <br><br><hr>
 ##### Project
 
-![dbtester system architecture](./dbtester.png)
+![Gophergauge system architecture](./dbtester.png)
 
 - Database Agent
-  - https://github.com/etcd-io/dbtester/tree/master/agent
+  - https://github.com/Kaartheek11/GopherGauge/tree/main/agent
 - Database Client
-  - https://github.com/etcd-io/dbtester/tree/master/control
+  - https://github.com/Kaartheek11/GopherGauge/tree/main/control
 - System Metrics
   - https://github.com/gyuho/linux-inspect
 - Test Data Analysis
-  - https://github.com/etcd-io/dbtester/tree/master/analyze
+  - https://github.com/Kaartheek11/GopherGauge/tree/main/analyze
   - https://github.com/gyuho/dataframe
   - https://github.com/gonum/plot
 
-For etcd, we recommend [etcd benchmark tool](https://github.com/coreos/etcd/tree/master/tools/benchmark).
 
-All logs and results can be found at https://github.com/etcd-io/dbtester/tree/master/test-results or https://console.cloud.google.com/storage/browser/dbtester-results/?authuser=0&project=etcd-development.
+All logs and results can be found at https://github.com/Kaartheek11/GopherGauge/tree/main/test-results
 
 
 <br><br><hr>
